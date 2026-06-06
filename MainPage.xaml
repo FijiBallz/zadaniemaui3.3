@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zadaniemaui3._3.MainPage">
+
+	<ScrollView>
+			<Grid RowSpacing="15" 
+              ColumnSpacing="10" 
+              Padding="20">
+
+				<Grid.RowDefinitions>
+					<RowDefinition Height="Auto" />
+					<RowDefinition Height="Auto" />
+					<RowDefinition Height="Auto" />
+					<RowDefinition Height="Auto" />
+					<RowDefinition Height="Auto" />
+				</Grid.RowDefinitions>
+
+				<Grid.ColumnDefinitions>
+					<ColumnDefinition Width="Auto" />
+					<ColumnDefinition Width="*" />
+				</Grid.ColumnDefinitions>
+
+				<Label Text="Imię:" 
+                   Grid.Row="0" 
+                   Grid.Column="0" 
+                   VerticalOptions="Center" />
+				<Entry x:Name="firstNameEntry" 
+                   Placeholder="Wpisz imię" 
+                   Grid.Row="0" 
+                   Grid.Column="1" />
+
+				<Label Text="Nazwisko:" 
+                   Grid.Row="1" 
+                   Grid.Column="0" 
+                   VerticalOptions="Center" />
+				<Entry x:Name="lastNameEntry" 
+                   Placeholder="Wpisz nazwisko" 
+                   Grid.Row="1" 
+                   Grid.Column="1" />
+
+				<Label Text="Email:" 
+                   Grid.Row="2" 
+                   Grid.Column="0" 
+                   VerticalOptions="Center" />
+				<Entry x:Name="emailEntry" 
+                   Placeholder="Wpisz email" 
+                   Keyboard="Email" 
+                   Grid.Row="2" 
+                   Grid.Column="1" />
+
+				<Label Text="Telefon:" 
+                   Grid.Row="3" 
+                   Grid.Column="0" 
+                   VerticalOptions="Center" />
+				<Entry x:Name="phoneEntry" 
+                   Placeholder="Wpisz telefon" 
+                   Keyboard="Telephone" 
+                   Grid.Row="3" 
+                   Grid.Column="1" />
+
+				<Button Text="Zarejestruj" 
+                    Grid.Row="4" 
+                    Grid.Column="0" 
+                    Grid.ColumnSpan="2" 
+                    BackgroundColor="Green" 
+                    TextColor="White" 
+                    Margin="0,10,0,0" 
+                    Clicked="OnRegisterClicked" />
+
+			</Grid>
+		</ScrollView>
+
+	</ContentPage>
